@@ -1,0 +1,623 @@
+/* Global font */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar base styles */
+.navbar {
+  background-color: #ffffff !important;
+}
+
+/* Brand (left side) */
+.navbar-brand {
+  font-family: 'Poppins', sans-serif;
+  font-size: 32px;
+  font-weight: 900; /* Black weight */
+  color: #A0153E !important;
+}
+s
+
+/* Nav links (right side tabs) */
+.navbar .navbar-nav .nav-link {
+  display: inline-block;              /* ensures padding affects background */
+  color: #A0153E !important;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 24px;                  /* more left/right padding */
+  border-radius: 9999px;              /* pill shape */
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              transform 0.8s ease;
+}
+
+/* Hover effect */
+.navbar .navbar-nav .nav-link:hover {
+  background-color: #A0153E;
+  color: #fff !important;
+  transform: translateY(-1px);        /* subtle lift effect */
+}
+
+/* Space between tabs */
+.navbar .navbar-nav .nav-item {
+  margin: 0 12px;
+}
+
+.red-section {
+  position: relative;
+  height: 100vh; /* full screen height */
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Carousel images fill the section */
+.red-section .carousel-item img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+/* Overlay with semi-transparent red background */
+.red-section .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(160, 21, 62, 0.95); /* deep red with opacity */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+}
+
+/* Heading */
+.red-section h2 {
+  font-family: 'Poppins Black', sans-serif; 
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+/* Slogan */
+.red-section p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* Button */
+.btn-contact {
+  background-color: #fff;
+  color: #A0153E;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-contact:hover {
+  background-color: #A0153E;
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  transform: translateY(-2px);
+}
+
+
+
+/* White background section */
+.white-section {
+  background-color: #ffffff;
+  color: #333333;
+  padding: 75px 0;
+}
+
+/* Heading */
+.white-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #A0153E;   /* same red accent */
+}
+
+/* Paragraph */
+.white-section p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Button style */
+.white-section .btn-learn {
+  background-color: #A0153E;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.white-section .btn-learn:hover {
+  background-color: #7d0f2c; /* darker red on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Title styling */
+.section-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #000000;   /* default color for "WELCOME TO" */
+  margin-bottom: 20px;
+}
+
+/* Highlight only MLBGTMS */
+.section-title .highlight {
+  color: #A0153E;   /* deep red */
+}
+
+/* About section image */
+.about-img {
+  max-width: 600px;              /* desktop size */
+  border-radius: 0px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.about-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+}
+
+/* Mobile adjustments */
+@media (max-width: 767.98px) {
+  .about-img {
+    max-width: 250px;            /* smaller image on mobile */
+  }
+
+  .white-section h2,
+  .white-section p,
+  .white-section .btn-learn {
+    text-align: center;          /* center all text */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Vision section with gradient background */
+.vision-section {
+  background: linear-gradient(90deg, #3A0816 0%, #A0153E 100%);
+  color: #ffffff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.mission-section {
+  background: linear-gradient(-90deg, #3A0816 0%, #A0153E 100%);
+  color: #ffffff;
+  padding: 50px 20px;
+  text-align: center;
+}
+/* Title */
+.vision-title {
+  font-family: 'Poppins Black', sans-serif; /* or another heavy font */
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+/* Slogan */
+.vision-slogan {
+  font-size: 16px;          /* font size */
+  font-style: italic;       /* italic style */
+  color: #D1CACA;           /* custom color */
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Mobile adjustments */
+@media (max-width: 767.98px) {
+  .vision-section {
+    padding: 50px 15px;
+  }
+
+  .vision-title {
+    font-size: 36px;
+  }
+
+  .vision-slogan {
+    font-size: 20px;
+  }
+}
+
+.principal-section {
+  padding: 75px 0;
+}
+
+
+
+.principal-note {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+
+
+/* Optional: make signature look natural on small screens */
+@media (max-width: 768px) {
+  .principal-signature {
+    max-width: 200px;
+    margin: 10px 0;
+  }
+}
+
+/* Title */
+.principal-title {
+  font-size: 48px;
+  font-family: 'Poppins Black', sans-serif; /* or another heavy font */
+  font-weight: bold;
+  color: black;
+}
+
+.principal-title .highlight {
+  color: #A0153E;
+}
+
+/* Signature align + gentle angle */
+.principal-signature {
+  max-width: 280px;
+  display: block;         /* ensures left align */
+  margin-left: 0;         /* forces it to the far left */
+  margin-top: 10px;
+  transform: rotate(-3deg);  /* slight angle */
+  transform-origin: left center;
+}
+
+/* Optional styling for note */
+.principal-note {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.principal-img {
+  max-width: 600px;        /* smaller size */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.principal-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.3);
+}
+
+
+ /* Teachers Section */
+    .teachers-section {
+      background-color: #fdfdfd;
+      padding: 75px 20px 0px 20px;
+    }
+
+    .teachers-title {
+      font-family: 'Poppins Black', sans-serif; /* or another heavy font */
+      font-size: 48px;
+      font-weight: 700;
+      color: black;
+      margin-bottom: 10px;
+    }
+
+    .teachers-title .highlight {
+      color: #A0153E;
+    }
+
+    .teachers-subtitle {
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 50px;
+    }
+
+    .teacher-card {
+      position: relative; /* anchor for overlay */
+      background: #ffffff;
+      border-radius: 50px;
+      overflow: hidden;              /* ensures image corners follow card radius */
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+      /* Custom width & height */
+      width: 300px;        /* adjust as needed */
+      height: 450px;       /* adjust as needed */
+      margin: 0 auto;      /* center the card in its column */
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+    }
+
+    .teacher-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.2);
+    }
+
+    .teacher-img {
+      width: 100%;                   /* full width of card */
+      height: 100%;                  /* full height of card */
+      object-fit: cover;             /* crop nicely without distortion */
+      display: block;
+      margin-bottom: 0;              /* remove spacing under image */
+      border-radius: 0;              /* no circular crop */
+    }
+
+    .teacher-name {
+      font-size: 25px;
+      font-weight: 600;
+      margin-top: 15px;              /* spacing below image */
+      margin-bottom: 3px;
+    }
+
+    .teacher-subject {
+      font-size: 20px;
+      font-weight: 600;
+      color: #A0153E;
+    }
+
+    .teacher-overlay {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      background-color: #A0153E; /* deep red */
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 18px;
+      opacity: 1;                /* hidden initially */
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      z-index: 2;                /* ensures it's above the image */
+    }
+
+    .btn-view-all {
+  background-color: #A0153E;   /* deep red */
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 30px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-view-all:hover {
+  background-color: #7d0f2f;   /* darker red on hover */
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+
+/* Contact Us Section */
+.contact-section {
+  padding: 75px 150px;
+}
+
+.contact-box {
+  background: linear-gradient(90deg, #3A0816 0%, #A0153E 100%);
+  border-radius: 50px;         /* rounded corners */
+  padding: 60px;
+  color: #fff;                 /* white text */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.contact-text h3 {
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 15px;
+}
+
+.contact-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+  .contact-text {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+}
+/* Contact Form Inputs */
+.contact-form .contact-input {
+  background-color: #fff;       /* white background */
+  border: none;                 /* remove default border */
+  border-radius: 30px;          /* rounded corners */
+  padding: 12px 20px;
+  font-size: 16px;
+  color: #333;                  /* dark text inside */
+  width: 100%;
+  transition: box-shadow 0.3s ease;
+}
+
+.contact-form .contact-input::placeholder {
+  color: #999;                  /* subtle placeholder */
+}
+
+.contact-form .contact-input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(255,255,255,0.6); /* glow effect */
+}
+
+/* Textarea */
+.contact-form textarea.contact-input {
+  border-radius: 20px;          /* slightly less rounded for large box */
+  resize: none;                 /* prevent manual resize */
+}
+
+/* Send Message Button */
+.btn-send {
+  background-color: #fff;       /* white background */
+  color: #A0153E;               /* deep red text */
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 10px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-send:hover {
+  background-color: #f1f1f1;    /* light grey hover */
+  color: #7d0f2f;               /* darker red text */
+  transform: translateY(-2px);  /* subtle lift */A
+}
+
+.contact-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical center */
+}
+
+.count-section {
+  margin-top: 75px;
+  background: linear-gradient(90deg, #3A0816 0%, #A0153E 100%);
+  color: #ffffff;
+  padding: 50px 20px;
+  text-align: center;
+}
+.count-section h1 {
+  font-family: 'Poppins Black', sans-serif; /* or another heavy font */
+  font-weight: 900;
+}
+
+/* Recent Events Section */
+.recent-events-section {
+  padding: 75px 20px 0px 20px;
+  background-color: #fdfdfd;
+}
+
+.events-title {
+  font-size: 48px;        /* large heading */
+  font-weight: 700;
+  color: #000;            /* black text */
+  margin-bottom: 8px;
+  letter-spacing: 2px;    /* spacing for impact */
+}
+
+.events-title .highlight {
+  color: #A0153E;         /* deep red highlight */
+}
+
+
+.events-subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+/* Event Cards */
+.event-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.2);
+}
+
+.event-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.event-body {
+  padding: 20px;
+  text-align: left;
+}
+
+.event-date {
+  font-size: 14px;
+  color: #A0153E;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.event-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.event-desc {
+  font-size: 16px;
+  color: #555;
+}
+
+/* View All Button */
+.btn-view-all {
+  background-color: #A0153E;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 30px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-view-all:hover {
+  background-color: #7d0f2f;
+  transform: translateY(-2px);
+}
+
+.btn-see-more {
+  background-color: #A0153E;   /* deep red */
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 30px; 
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+}
+
+.btn-see-more:hover {
+  background-color: #7d0f2f;   /* darker red on hover */
+  transform: translateY(-2px); /* subtle lift */
+  color: #fff;
+}
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 0;
+  height: 4px;              /* ← thicker line */
+  background-color: #A0153E;
+  transition: all 0.3s ease;
+}
+
+.nav-link.active::after,
+.nav-link:hover::after {
+  width: 100%;
+  left: 0;
+}
+.title-text{
+font-family: 'Poppins Black', sans-serif;
+
+}

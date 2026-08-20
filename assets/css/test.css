@@ -1,0 +1,27 @@
+.theme-color {
+  color: #A0153E;
+}
+.theme-color {
+  color: #A0153E;
+}
+
+/* Social icon circle style */
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;       /* circle size */
+  height: 40px;
+  border: 2px solid #A0153E; /* deep red border */
+  border-radius: 50%;        /* makes it circular */
+  background-color: #fff;    /* white circle */
+  color: #A0153E;            /* icon in red */
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.social-icon:hover {
+  background-color: #A0153E; /* circle turns red */
+  color: #fff;               /* icon turns white */
+}
