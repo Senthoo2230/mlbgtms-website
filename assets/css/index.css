@@ -25,16 +25,18 @@ s
   font-weight: 500;
   padding: 8px 24px;                  /* more left/right padding */
   border-radius: 9999px;              /* pill shape */
-  transition: background-color 0.3s ease,
-              color 0.3s ease,
-              transform 0.8s ease;
+  transition: background-color 0.25s ease,
+              color 0.25s ease,
+              transform 0.25s ease,
+              box-shadow 0.25s ease;
 }
 
 /* Hover effect */
 .navbar .navbar-nav .nav-link:hover {
   background-color: #A0153E;
   color: #fff !important;
-  transform: translateY(-1px);        /* subtle lift effect */
+  box-shadow: 0 8px 16px rgba(160, 21, 62, 0.24);
+  transform: translateY(-3px);
 }
 
 /* Space between tabs */
@@ -620,4 +622,62 @@ s
 .title-text{
 font-family: 'Poppins Black', sans-serif;
 
+}
+
+.success-message {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+    background: #f0fff4;
+    animation: successSlide 0.5s ease forwards;
+}
+
+.success-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background: #28a745;
+    color: white;
+    font-size: 32px;
+    line-height: 55px;
+    animation: successPop 0.5s ease;
+}
+
+.success-message h4 {
+    margin-bottom: 5px;
+}
+
+.success-message p {
+    margin: 0;
+}
+
+@keyframes successPop {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    70% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes successSlide {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }

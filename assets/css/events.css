@@ -1,0 +1,127 @@
+.page-hero {
+  width: 100%;
+  height: 200px;                 /* adjust height if needed */
+  background: url("../img/about_us_bg.jpg") center/cover no-repeat;
+  position: relative;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(160, 21, 62, 0.75); /* red transparent overlay */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay h1 {
+  font-family: 'Poppins Black', sans-serif;
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+#coming_event img {
+  height: 450px;      /* Change this value as you like */
+  object-fit: cover;  /* Prevent stretching */
+}
+.event-box {
+  background-color: #e9ecef;   /* Ash color */
+  width: 70%;
+  padding: 30px;
+  position: absolute;
+  bottom: -60px;               /* Half outside */
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* Countdown container */
+.countdown-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  position: absolute;
+  top: -40px;   /* Half outside */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Red boxes */
+.time-box {
+  background: #dc3545;   /* Bootstrap red */
+  color: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 80px;
+}
+
+.time-box h5 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.time-box small {
+  font-size: 12px;
+}
+.event-details span {
+  font-weight: 500;
+  color: #555;
+}
+
+.event-details i {
+  font-size: 18px;
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+.date-box {
+  width: 90px;
+  height: 90px;
+  background: #dc3545;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-shrink: 0; /* IMPORTANT */
+  color:white;
+  font-size: 36px;
+}
+.date-box h4 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.date-box small {
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.event-card h6 {
+  font-weight: 600;
+}
+
+.event-card {
+  border: none;
+  transition: 0.3s;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+}
+.date-box .day {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.date-box .month {
+  font-size: 12px;
+  margin-top: 2px; /* controls gap */
+  letter-spacing: 1px;
+}

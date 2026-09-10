@@ -18,7 +18,13 @@
 
 
     <link rel="stylesheet" href="<?php echo base_url('assets/css/index.css'); ?>">
+    <link rel="stylesheet" href="<?php echo base_url('assets/css/events.css'); ?>">
     <link rel="stylesheet" href="<?php echo base_url('assets/css/test.css'); ?>">
+    <?php if (!empty($page_css)): ?>
+        <?php foreach ($page_css as $stylesheet): ?>
+            <link rel="stylesheet" href="<?= base_url($stylesheet) ?>">
+        <?php endforeach; ?>
+    <?php endif; ?>
 </head>
 
 <body>

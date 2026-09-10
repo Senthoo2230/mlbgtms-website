@@ -50,5 +50,8 @@ defined('BASEPATH') or exit('No direct script access allowed');
 |		my-controller/my-method	-> my_controller/my_method
 */
 $route['default_controller'] = 'Home_controller';
+$route['events'] = 'Event_controller/index';
+$route['about-us'] = 'About_controller/index';
+$route['academics'] = 'Academic_controller/index';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;

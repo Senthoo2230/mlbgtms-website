@@ -215,67 +215,62 @@
 
         <!-- Events Grid -->
         <div class="row mt-5">
-            <!-- Event 1 -->
-            <div class="col-md-4 mb-4">
-                <div class="event-card">
-                    <img src="<?= base_url('assets/img/event1.jpg') ?>" alt="Event 1" class="event-img img-fluid">
-                    <div class="event-body">
-                        <h5 class="event-date">Nov 25, 2025</h5>
-                        <h4 class="event-title">Science Fair</h4>
-                        <p class="event-desc">
-                            Our students showcased innovative projects and experiments at the annual science fair.
-                        </p>
-                        <div class="mt-4 text-end">
-                            <a href="events.html" class="btn btn-see-more">See More</a>
+            <?php if (!empty($events)): ?>
+
+                <?php foreach ($events as $event): ?>
+
+                    <div class="col-md-4 mb-4">
+
+                        <div class="event-card">
+
+                            <img src="<?= base_url('assets/img/events/' . $event->event_image) ?>"
+                                alt="<?= html_escape($event->event_title) ?>"
+                                class="event-img img-fluid">
+
+                            <div class="event-body">
+
+                                <h5 class="event-date">
+                                    <?= date('M d, Y', strtotime($event->event_date)) ?>
+                                </h5>
+
+                                <h4 class="event-title">
+                                    <?= html_escape($event->event_title) ?>
+                                </h4>
+
+                                <p class="event-desc">
+                                    <?= html_escape($event->event_description) ?>
+                                </p>
+
+                                <div class="mt-4 text-end">
+
+                                    <a href="<?= base_url('events/view/' . $event->id) ?>"
+                                        class="btn btn-see-more">
+                                        See More
+                                    </a>
+
+                                </div>
+
+                            </div>
+
                         </div>
+
                     </div>
 
+                <?php endforeach; ?>
+
+            <?php else: ?>
+
+                <div class="col-12 text-center">
+                    <p>No events available.</p>
                 </div>
-            </div>
 
-            <!-- Event 1 -->
-            <div class="col-md-4 mb-4">
-                <div class="event-card">
-                    <img src="<?= base_url('assets/img/event1.jpg') ?>" alt="Event 1" class="event-img img-fluid">
-                    <div class="event-body">
-                        <h5 class="event-date">Nov 25, 2025</h5>
-                        <h4 class="event-title">Science Fair</h4>
-                        <p class="event-desc">
-                            Our students showcased innovative projects and experiments at the annual science fair.
-                        </p>
-                        <div class="mt-4 text-end">
-                            <a href="events.html" class="btn btn-see-more">See More</a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- Event 1 -->
-            <div class="col-md-4 mb-4">
-                <div class="event-card">
-                    <img src="<?= base_url('assets/img/event1.jpg') ?>" alt="Event 1" class="event-img img-fluid">
-                    <div class="event-body">
-                        <h5 class="event-date">Nov 25, 2025</h5>
-                        <h4 class="event-title">Science Fair</h4>
-                        <p class="event-desc">
-                            Our students showcased innovative projects and experiments at the annual science fair.
-                        </p>
-                        <div class="mt-4 text-end">
-                            <a href="events.html" class="btn btn-see-more">See More</a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-
+            <?php endif; ?>
 
         </div>
 
         <!-- View All Button -->
         <div class="mt-4">
-            <a href="events.html" class="btn btn-view-all">View All Events</a>
+            <a href="<?= site_url('events') ?>" class="btn btn-view-all">View All Events</a>
         </div>
     </div>
 </section>

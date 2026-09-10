@@ -16,6 +16,8 @@ class Home_controller extends CI_Controller
         $data['title'] = "Home";
         $data['teachers'] = $this->Home_model->get_teachers();
         $data['counts'] = $this->Home_model->get_counts();
+        $data['events'] = $this->Home_model->get_events();
+
         $this->load->view('layout/head', $data);
         $this->load->view('layout/nav');
         $this->load->view('home/home');

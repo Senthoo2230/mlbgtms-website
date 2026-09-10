@@ -13,15 +13,15 @@
         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
             <ul class="navbar-nav">
                 <li class="nav-item mx-3">
-                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="<?= site_url() ?>">Home</a>
                 </li>
 
                 <li class="nav-item mx-3">
-                    <a class="nav-link" href="about_us.html">About Us</a>
+                    <a class="nav-link" href="<?= site_url('about-us') ?>">About Us</a>
                 </li>
 
                 <li class="nav-item mx-3">
-                    <a class="nav-link" href="academics.html">Academic</a>
+                    <a class="nav-link" href="<?= site_url('academics') ?>">Academic</a>
                 </li>
 
                 <li class="nav-item mx-3">
@@ -29,7 +29,7 @@
                 </li>
 
                 <li class="nav-item mx-3">
-                    <a class="nav-link" href="events.html">Events</a>
+                    <a class="nav-link" href="<?= site_url('events') ?>">Events</a>
                 </li>
             </ul>
 

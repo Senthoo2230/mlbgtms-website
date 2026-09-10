@@ -25,6 +25,23 @@ class Home_model extends CI_Model
             ->get('counts')
             ->row();
     }
+
+    // Get all events
+    public function get_events()
+    {
+        $this->db->order_by('event_date', 'DESC');
+        $this->db->limit(3);
+
+        return $this->db->get('events')->result();
+    }
+
+    public function get_all_events()
+    {
+        return $this->db
+            ->order_by('event_date', 'DESC')
+            ->get('events')
+            ->result();
+    }
 }
                         
 /* End of file Home.php */

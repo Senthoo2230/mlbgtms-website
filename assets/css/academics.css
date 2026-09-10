@@ -1,0 +1,14 @@
+.page-hero { position: relative; height: 200px; background: url('../img/about_us_bg.jpg') center/cover no-repeat; }
+.hero-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(160, 21, 62, .75); }
+.hero-overlay h1 { font-family: 'Poppins Black', sans-serif; color: #fff; font-size: 40px; font-weight: 600; letter-spacing: 1px; }
+.text-theme, .number { color: #a0153e !important; }.number { font-weight: 700; }
+.theme-select { border-color: #a0153e; color: #555; }.theme-select:focus { border-color: #a0153e; box-shadow: 0 0 0 .2rem rgba(160, 21, 62, .15); }
+.theme-gradient-lr, .theme-gradient-rl { padding: 18px; background: linear-gradient(90deg, #3a0816, #a0153e); color: #fff; font-size: 2rem; text-align: center; }
+.theme-gradient-rl { background: linear-gradient(90deg, #a0153e, #3a0816); }
+.count-section-about { padding: 50px 20px; background: linear-gradient(90deg, #3a0816, #a0153e); color: #fff; text-align: center; }.count-section-about h1 { font-weight: 900; }
+.student_tbl { font-family: 'Poppins Black', sans-serif; font-size: 24px; }.best_bg { background: #eee; }
+.percentage-section { height: 300px; background: #fff; }.percentage-text { color: #a0153e; font-size: 6rem; font-weight: 700; }.passed-text { font-size: 3rem; font-weight: 500; }
+#perfomers .carousel-control-prev, #perfomers .carousel-control-next, #scholership_perfomers .carousel-control-prev, #scholership_perfomers .carousel-control-next { width: 60px; }
+#perfomers .carousel-control-prev, #scholership_perfomers .carousel-control-prev { left: 0; }
+#perfomers .carousel-control-next, #scholership_perfomers .carousel-control-next { right: 0; }
+@media (max-width: 767.98px) { .page-hero { height: 160px; }.percentage-text { font-size: 4rem; }.passed-text { font-size: 2rem; } }
