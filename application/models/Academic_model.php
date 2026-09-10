@@ -84,4 +84,43 @@ class Academic_model extends CI_Model
             ->get('academic_best_performers')
             ->result_array();
     }
+
+    public function get_scholarship_achievements()
+    {
+        return $this->db
+            ->order_by('year', 'DESC')
+            ->order_by('display_order', 'ASC')
+            ->get('academic_scholarship_achievements')
+            ->result_array();
+    }
+
+    public function get_scholarship_achievement_years()
+    {
+        return $this->db
+            ->select('year')
+            ->group_by('year')
+            ->order_by('year', 'DESC')
+            ->get('academic_scholarship_achievements')
+            ->result_array();
+    }
+
+    public function get_scholarship_best_performers()
+    {
+        return $this->db
+            ->select('year, name, marks')
+            ->order_by('year', 'DESC')
+            ->order_by('marks', 'DESC')
+            ->get('scholarship_best_perform')
+            ->result_array();
+    }
+
+    public function get_scholarship_best_performer_years()
+    {
+        return $this->db
+            ->select('year')
+            ->group_by('year')
+            ->order_by('year', 'DESC')
+            ->get('scholarship_best_perform')
+            ->result_array();
+    }
 }

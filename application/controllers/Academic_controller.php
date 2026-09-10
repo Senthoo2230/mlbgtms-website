@@ -25,6 +25,10 @@ class Academic_controller extends CI_Controller
         $data['ol_achievement_results'] = $this->Academic_model->get_ol_achievement_results();
         $data['ol_achievement_years'] = $this->Academic_model->get_ol_achievement_years();
         $data['best_performers'] = $this->Academic_model->get_best_performers();
+        $data['scholarship_achievements'] = $this->Academic_model->get_scholarship_achievements();
+        $data['scholarship_achievement_years'] = $this->Academic_model->get_scholarship_achievement_years();
+        $data['scholarship_best_performers'] = $this->Academic_model->get_scholarship_best_performers();
+        $data['scholarship_best_performer_years'] = $this->Academic_model->get_scholarship_best_performer_years();
 
         $this->load->view('layout/head', $data);
         $this->load->view('layout/nav');

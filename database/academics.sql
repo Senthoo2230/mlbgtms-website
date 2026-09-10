@@ -96,6 +96,23 @@ CREATE TABLE IF NOT EXISTS `academic_scholarship_achievements` (
     KEY `idx_academic_scholarship_order` (`display_order`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
+CREATE TABLE IF NOT EXISTS `scholarship_best_perform` (
+    `year` YEAR NOT NULL,
+    `name` VARCHAR(100) NOT NULL,
+    `marks` DECIMAL(5,2) UNSIGNED NOT NULL DEFAULT 0,
+    PRIMARY KEY (`year`, `name`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT INTO `scholarship_best_perform` (`year`, `name`, `marks`)
+VALUES
+    (2025, 'Aninila', 189.50),
+    (2025, 'Kavindi', 184.00),
+    (2026, 'Nethmi', 192.00),
+    (2026, 'Sathsarani', 188.50),
+    (2026, 'Dinuli', 185.00)
+ON DUPLICATE KEY UPDATE
+    `marks` = VALUES(`marks`);
+
 INSERT INTO `academic_statistics` (`metric_key`, `metric_label`, `metric_value`, `display_order`, `is_active`)
 VALUES
     ('students', 'Students', 294, 1, 1),
