@@ -25,7 +25,7 @@
                 </li>
 
                 <li class="nav-item mx-3">
-                    <a class="nav-link" href="teachers.html">Teachers</a>
+                    <a class="nav-link" href="<?= site_url('teachers') ?>">Teachers</a>
                 </li>
 
                 <li class="nav-item mx-3">

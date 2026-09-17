@@ -34,4 +34,47 @@ class About_model extends CI_Model
                 ->result_array()
         );
     }
+
+    public function get_all_principals()
+    {
+        return $this->db
+            ->order_by('display_order', 'ASC')
+            ->order_by('id', 'ASC')
+            ->get('about_principals')
+            ->result_array();
+    }
+
+    public function get_principal($id)
+    {
+        return $this->db
+            ->where('id', (int) $id)
+            ->get('about_principals')
+            ->row_array();
+    }
+
+    public function add_principal($data)
+    {
+        return $this->db->insert('about_principals', $data);
+    }
+
+    public function update_principal($id, $data)
+    {
+        return $this->db
+            ->where('id', (int) $id)
+            ->update('about_principals', $data);
+    }
+
+    public function delete_principal($id)
+    {
+        return $this->db
+            ->where('id', (int) $id)
+            ->delete('about_principals');
+    }
+
+    public function update_about_us($id, $data)
+    {
+        return $this->db
+            ->where('id', $id)
+            ->update('about_us', $data);
+    }
 }

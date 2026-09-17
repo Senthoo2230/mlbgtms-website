@@ -51,7 +51,16 @@ defined('BASEPATH') or exit('No direct script access allowed');
 */
 $route['default_controller'] = 'Home_controller';
 $route['events'] = 'Event_controller/index';
+$route['events/view/(:num)'] = 'Event_controller/view/$1';
 $route['about-us'] = 'About_controller/index';
 $route['academics'] = 'Academic_controller/index';
+$route['teachers'] = 'Teacher_controller/index';
+$route['teachers/view/(:num)'] = 'Teacher_controller/view/$1';
+$route['login'] = 'Auth/login';
+$route['register'] = 'Auth/register';
+$route['logout'] = 'Auth/logout';
+$route['dashboard'] = 'Dashboard/index';
+$route['dashboard/home'] = 'Dashboard/home';
+$route['dashboard/about-us'] = 'Dashboard/about_us';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;

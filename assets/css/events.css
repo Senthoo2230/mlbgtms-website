@@ -125,3 +125,14 @@
   margin-top: 2px; /* controls gap */
   letter-spacing: 1px;
 }
+
+.event-list-link {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.event-list-link:hover {
+  color: inherit;
+}

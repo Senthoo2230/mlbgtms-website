@@ -1,0 +1,70 @@
+.staff-single-section {
+  background: #f8f8f8;
+  min-height: 520px;
+}
+
+.staff-profile-box,
+.staff-info-box {
+  height: 100%;
+  background: #ffffff;
+  padding: 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.staff-image-box {
+  height: 420px;
+  background: #e8e8e8;
+  text-align: center;
+}
+
+.staff-single-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.staff-single-name {
+  color: #222222;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.staff-description p {
+  color: #666666;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.staff-info-box h4 {
+  color: #222222;
+  font-weight: 600;
+}
+
+.staff-info-list li {
+  color: #666666;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.staff-info-list strong {
+  color: #222222;
+  display: inline-block;
+  min-width: 105px;
+}
+
+.staff-info-list a {
+  color: #a0153e;
+  margin-left: 14px;
+}
+
+@media (max-width: 575px) {
+  .staff-profile-box,
+  .staff-info-box {
+    padding: 20px;
+  }
+
+  .staff-image-box {
+    height: 350px;
+  }
+}

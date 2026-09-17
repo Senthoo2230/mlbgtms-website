@@ -29,10 +29,18 @@ if (!empty($events)) {
 
             <div class="event-box shadow" data-countdown-target="<?= $upcoming_timestamp * 1000 ?>">
                 <div class="countdown-boxes">
-                    <div class="time-box"><h5 data-countdown="days">00</h5><small>Days</small></div>
-                    <div class="time-box"><h5 data-countdown="hours">00</h5><small>Hours</small></div>
-                    <div class="time-box"><h5 data-countdown="minutes">00</h5><small>Mins</small></div>
-                    <div class="time-box"><h5 data-countdown="seconds">00</h5><small>Sec</small></div>
+                    <div class="time-box">
+                        <h5 data-countdown="days">00</h5><small>Days</small>
+                    </div>
+                    <div class="time-box">
+                        <h5 data-countdown="hours">00</h5><small>Hours</small>
+                    </div>
+                    <div class="time-box">
+                        <h5 data-countdown="minutes">00</h5><small>Mins</small>
+                    </div>
+                    <div class="time-box">
+                        <h5 data-countdown="seconds">00</h5><small>Sec</small>
+                    </div>
                 </div>
 
                 <h4 class="mt-5"><?= html_escape($upcoming_event->event_title) ?></h4>
@@ -62,26 +70,26 @@ if (!empty($events)) {
 </section>
 
 <script>
-document.addEventListener('DOMContentLoaded', function () {
-    const countdown = document.querySelector('[data-countdown-target]');
-    if (!countdown) return;
+    document.addEventListener('DOMContentLoaded', function() {
+        const countdown = document.querySelector('[data-countdown-target]');
+        if (!countdown) return;
 
-    function updateCountdown() {
-        const remaining = Math.max(0, Number(countdown.dataset.countdownTarget) - Date.now());
-        const values = {
-            days: Math.floor(remaining / 86400000),
-            hours: Math.floor(remaining / 3600000) % 24,
-            minutes: Math.floor(remaining / 60000) % 60,
-            seconds: Math.floor(remaining / 1000) % 60
-        };
-        Object.keys(values).forEach(function (unit) {
-            countdown.querySelector('[data-countdown="' + unit + '"]').textContent = String(values[unit]).padStart(2, '0');
-        });
-    }
+        function updateCountdown() {
+            const remaining = Math.max(0, Number(countdown.dataset.countdownTarget) - Date.now());
+            const values = {
+                days: Math.floor(remaining / 86400000),
+                hours: Math.floor(remaining / 3600000) % 24,
+                minutes: Math.floor(remaining / 60000) % 60,
+                seconds: Math.floor(remaining / 1000) % 60
+            };
+            Object.keys(values).forEach(function(unit) {
+                countdown.querySelector('[data-countdown="' + unit + '"]').textContent = String(values[unit]).padStart(2, '0');
+            });
+        }
 
-    updateCountdown();
-    window.setInterval(updateCountdown, 1000);
-});
+        updateCountdown();
+        window.setInterval(updateCountdown, 1000);
+    });
 </script>
 
 <section id="events_cards" class="py-5">
@@ -92,31 +100,33 @@ document.addEventListener('DOMContentLoaded', function () {
                 <?php foreach ($events as $event): ?>
                     <?php $event_date = strtotime($event->event_date); ?>
                     <div class="col-md-4">
-                        <div class="shadow-sm mb-4">
-                            <img src="<?= base_url('assets/img/events/' . $event->event_image) ?>"
-                                class="card-img-top" alt="<?= html_escape($event->event_title) ?>">
-                        </div>
+                        <a href="<?= site_url('events/view/' . (int) $event->id); ?>" class="event-list-link">
+                            <div class="shadow-sm mb-4">
+                                <img src="<?= base_url('assets/img/events/' . $event->event_image) ?>"
+                                    class="card-img-top" alt="<?= html_escape($event->event_title) ?>">
+                            </div>
 
-                        <div>
-                            <div class="d-flex">
-                                <div class="date-box text-center me-3">
-                                    <div class="day"><?= date('d', $event_date) ?></div>
-                                    <div class="month"><?= strtoupper(date('M', $event_date)) ?></div>
-                                </div>
+                            <div>
+                                <div class="d-flex">
+                                    <div class="date-box text-center me-3">
+                                        <div class="day"><?= date('d', $event_date) ?></div>
+                                        <div class="month"><?= strtoupper(date('M', $event_date)) ?></div>
+                                    </div>
 
-                                <div>
-                                    <h6 class="mb-1"><?= html_escape($event->event_title) ?></h6>
-                                    <p class="mb-1 text-muted"><?= html_escape($event->event_description) ?></p>
-                                    <small class="text-secondary">
-                                        <i class="fa-solid fa-clock me-1 text-danger"></i> <?= html_escape($event->event_time) ?>
-                                    </small>
-                                    <small class="text-secondary">
-                                        <i class="fa-solid fa-calendar-days me-1 text-success"></i>
-                                        <?= date('d F Y', $event_date) ?>
-                                    </small>
+                                    <div>
+                                        <h6 class="mb-1"><?= html_escape($event->event_title) ?></h6>
+                                        <p class="mb-1 text-muted"><?= html_escape($event->event_description) ?></p>
+                                        <small class="text-secondary">
+                                            <i class="fa-solid fa-clock me-1 text-danger"></i> <?= html_escape($event->event_time) ?>
+                                        </small>
+                                        <small class="text-secondary">
+                                            <i class="fa-solid fa-calendar-days me-1 text-success"></i>
+                                            <?= date('d F Y', $event_date) ?>
+                                        </small>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
+                        </a>
                     </div>
                 <?php endforeach; ?>
             <?php else: ?>

@@ -149,7 +149,7 @@
 
         <!-- View All Button -->
         <div class="mt-4">
-            <a href="teachers.html" class="btn btn-view-all">View All</a>
+            <a href="<?= site_url('teachers') ?>" class="btn btn-view-all">View All</a>
         </div>
 
     </div>
